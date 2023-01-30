@@ -1,2 +1,3 @@
 **DATATYPE CONVERSIONS AND REPRESENTATION**
+
 This lab wasn't too difficult. I understood all the content, and the file to hex visualization was actually really neat to mess around with. It was a little tricky to work with the signed numbers, but I think I figured it out. The games were pretty tough. The flippy bit game was super difficult, and I had to get lucky to get to 5. Even once I did, I immediately died. The trick was looking for the easy ones instead of going for the most pressing ones. The Cisco Binary game was pretty easy for levels 1 and 2, but 3 definitely got pretty challenging. I barely made it through 4 by doing the easy ones while I tried to math out the tougher ones.
