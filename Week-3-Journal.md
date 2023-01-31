@@ -1,0 +1,3 @@
+**LAB 1: CPU**
+
+The CPU lab was a little tricky. Fortunately, I have taken a lot of computer science and programming, and while that was directly applicable it definitely had me in the right headspace to think like the computer. Most of the problems were pretty simple. I had a little trouble checking if I had the addition and comparison instructions correct, but with the added table on the bottom of the lab instructions I was able to figure it out. Problem 10 was also a little tricky, but I followed my gut and realized that if I added R00 to R02 and then added R01 to R02 it would add the first to 0 and then add the second to the first, completing the problem.
