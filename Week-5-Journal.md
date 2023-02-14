@@ -1,4 +1,4 @@
-**Lab 1: RAID Calculations**      
+**Lab 1: RAID Calculations**
 1. Largest capacity hard drive I found: 22TB for $499
 2. Largest capacity SSD I found: 96TB for $3,799
 3. Difference between two 4TB hard drives: $60, likely because of the extra 2000 RPM
