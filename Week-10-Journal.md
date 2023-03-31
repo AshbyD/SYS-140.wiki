@@ -1,0 +1,2 @@
+**LAB 1: Networking #1**        
+This was a pretty simple lab. It was just a lot of entering commands into command prompt on the VM. Overall, I didn't learn much new since I've had to use a lot of these extensively in NET-150 (which I am taking concurrently). Some of the commands we examined were *ping*, *tracert*, *getmac*, *hostname*, *netstat*, and *ipconfig/all*. These give different pieces of information about the computer that have come in handy for me before when dealing with networks.
