@@ -1,0 +1,2 @@
+**LAB 1: Linux Lab - From the Source Code**        
+This was a pretty simple lab. My computer wouldn't turn on, so I had to reinstall Ubuntu for a VM on another computer. Aside from that, I was able to follow the instructions in the terminal without a problem. I don't really understand what Git or Vim are used for, but it's definitely good to know how to open Vim and at least have some knowledge about them. 
